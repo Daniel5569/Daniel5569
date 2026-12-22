@@ -1,133 +1,50 @@
-# Daniel — AI Infrastructure Engineer
+# Daniel Ciafro
 
-Full-stack engineer building **production-shaped AI infrastructure**: async agent systems, human-in-the-loop workflows, compliance ops, and AI-native back-office tooling.
+Freelance developer. I build automations for documents, orders and back-office work, where the program does the repetitive part and a person approves what matters.
 
-Every project here is a public proof of work — small enough to inspect end-to-end, but built with the same control-plane boundaries used in production AI companies.
+Everything here is a demo or a small tool made with invented data. Each README says what works, what is simulated, and what is missing.
 
-> **Open to contracts and full-time roles** in AI infrastructure, agentic backend systems, and production AI tooling. → simbalanani@gmail.com
-
----
-
-## Portfolio
-
-### 1. Stateful Agentic Sandbox Orchestrator
-[![CI](https://github.com/Daniel5569/stateful-agentic-sandbox-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/stateful-agentic-sandbox-orchestrator/actions/workflows/ci.yml)
-![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-
-Async control plane for terminal-use and code-executing agents. Gateway → Redis Streams → Python FastAPI engine → PostgreSQL. Includes delta workspace hydration, policy admission, dead-letter handling, and CI with real Postgres/Redis containers.
-
-**Stack:** Node.js · Next.js · TypeScript · Python · FastAPI · Redis Streams · PostgreSQL · Docker  
-[→ Repository](https://github.com/Daniel5569/stateful-agentic-sandbox-orchestrator)
+> **Open to freelance work and contracts.** → simbalanani@gmail.com
 
 ---
 
-### 2. Multichannel Document Intelligence Platform
-[![CI](https://github.com/Daniel5569/multichannel-document-intelligence-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/multichannel-document-intelligence-platform/actions/workflows/ci.yml)
-![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
+## Start here
 
-Async document ingestion for contracts, claims, and invoices. Typed extraction evidence, 3NF PostgreSQL model, XCLAIM-based dead-letter recovery, and human validation events — no flat JSON blobs.
+### [Casework Platform](https://github.com/Daniel5569/aspnetcore-casework-platform)
+Back-end for a public office's digital desk: a citizen files a case, the office reviews and closes it, and every change is recorded.
+43 unit tests, plus integration tests on a real SQL Server that run in CI.
+**.NET 9 · SQL Server · Keycloak · Docker**
 
-**Stack:** Node.js · Next.js · TypeScript · Python · FastAPI · Redis Streams · PostgreSQL · Docker  
-[→ Repository](https://github.com/Daniel5569/multichannel-document-intelligence-platform)
+### [Financial data search with MCP](https://github.com/Daniel5569/aircfo-rag-demo) · [live demo](https://aircfo-rag-demo.vercel.app)
+Ask why a cost went up and get the transactions behind it. The tools work from Claude through MCP; the live page runs without a model and picks the tool by keyword. The first request can take about a minute.
+**Python · FastAPI · MCP · React**
 
----
-
-### 3. CRM Revenue Ops Agent Workflow
-[![CI](https://github.com/Daniel5569/revenue-ops-agent-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/revenue-ops-agent-workflow/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-
-Policy-gated CRM automation: SHA-256 content-addressed idempotency, three-tier action classification (auto_safe / requires_approval / blocked), and an immutable pre-response audit log. 12 passing tests.
-
-**Stack:** Next.js · TypeScript · Python · PostgreSQL · Redis  
-[→ Repository](https://github.com/Daniel5569/revenue-ops-agent-workflow) · [→ Live Demo](https://revenue-ops-agent-workflow-web.vercel.app)
+### [Ops Workflow Automation](https://github.com/Daniel5569/ops-workflow-automation-platform) · [live demo](https://ops-workflow-automation-platform.vercel.app)
+One queue for supplier approvals, customer escalations and invoice exceptions. Fixed rules suggest, a person decides. No AI model.
+**Next.js · Prisma · PostgreSQL · Python · Redis Streams**
 
 ---
 
-### 4. LLM Evaluation & Observability Platform
-[![CI](https://github.com/Daniel5569/llm-evaluation-observability-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/llm-evaluation-observability-platform/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
+## Pipelines with a queue and a database
 
-Release-gate dashboard for prompt quality: pass rates, regression detection, severity classification, latency, cost, human review queue, and deployment recommendations — all as pure functions with Vitest coverage.
+| Project | What works | What it is not |
+|---|---|---|
+| [Document pipeline](https://github.com/Daniel5569/multichannel-document-intelligence-platform) | Queue, extraction of five labelled fields from text, database, recovery of stuck jobs | No AI, no OCR |
+| [Text-to-SQL safety steps](https://github.com/Daniel5569/text-to-sql-proactive-data-analyst-engine) | SQL validator, read-only execution, audit | Two known questions, no AI |
+| [Agent job queue](https://github.com/Daniel5569/stateful-agentic-sandbox-orchestrator) | Command checks, queue, file sync, event log | Not a secure sandbox |
+| [Supplier golden record](https://github.com/Daniel5569/supplier-golden-record-engine) (Italian) | Duplicate suppliers merged; doubtful fields go to a person. Claude is optional | Few tests so far |
 
-**Stack:** Next.js 15 · React 19 · TypeScript · Tailwind CSS · Vitest  
-[→ Repository](https://github.com/Daniel5569/llm-evaluation-observability-platform) · [→ Live Demo](https://llm-evaluation-observability-platfo.vercel.app)
+Each one has a Docker Compose file to run it locally.
 
----
+## Interface demos and small tools
 
-### 5. Security Compliance Evidence Automation (EvidenceOps)
-[![CI](https://github.com/Daniel5569/security-compliance-evidence-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/security-compliance-evidence-automation/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-
-SOC 2 / ISO 27001 / customer review ops console: reviewer workflow, gap analysis, hash-chained tamper-evident audit trail, and package builder. Designed for compliance teams managing multiple frameworks simultaneously.
-
-**Stack:** Next.js 15 · TypeScript · Drizzle ORM · PostgreSQL  
-[→ Repository](https://github.com/Daniel5569/security-compliance-evidence-automation) · [→ Live Demo](https://security-compliance-evidence-automa.vercel.app)
-
----
-
-### 6. Ops Workflow Automation Platform
-[![CI](https://github.com/Daniel5569/ops-workflow-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/ops-workflow-automation-platform/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-
-Centralized queue for vendor approvals, customer escalations, and invoice exceptions. AI recommendations, human review gate, Zod-validated API, and PostgreSQL audit log. Gateway → Redis Streams → Python FastAPI worker.
-
-**Stack:** Next.js 15 · TypeScript · Prisma · Python · FastAPI · Redis Streams · PostgreSQL  
-[→ Repository](https://github.com/Daniel5569/ops-workflow-automation-platform) · [→ Live Demo](https://ops-workflow-automation-platform.vercel.app)
+- [LLM evaluation dashboard](https://github.com/Daniel5569/llm-evaluation-observability-platform): screen and scoring rules, sample data
+- [Compliance evidence console](https://github.com/Daniel5569/security-compliance-evidence-automation): evidence review and a hash-linked audit log
+- [Support reply control](https://github.com/Daniel5569/support-knowledge-agent-control-plane): rules that decide when a person must approve a reply
+- [CRM approval flow](https://github.com/Daniel5569/revenue-ops-agent-workflow): risk tiers and approvals, in memory
+- [spendcap](https://github.com/Daniel5569/spendcap): a spending limit for programs that call AI models (Python, 19 tests)
+- [time-to-budget](https://github.com/Daniel5569/time-to-budget): time saved is not a budget cut, a one-page calculator
 
 ---
-
-### 7. Support Knowledge Agent Control Plane
-![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-
-Governed AI support agent for B2B SaaS: deterministic retrieval (unit-assertable ranking), composable risk detection, JSON Schema cross-boundary contracts, and explicit action blocking for refunds and cancellations.
-
-**Stack:** Next.js 15 · TypeScript · Python 3.12 · FastAPI  
-[→ Repository](https://github.com/Daniel5569/support-knowledge-agent-control-plane)
-
----
-
-### 8. Text-to-SQL Proactive Data Analyst Engine
-![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-
-Safe text-to-SQL with semantic governance: business language → governed metrics → parser-validated SQL → read-only sandbox → chart generation. Rejects writes, unsafe tables, and malformed queries at the Python layer.
-
-**Stack:** Next.js · TypeScript · Python · FastAPI · PostgreSQL · Redis Streams · Docker  
-[→ Repository](https://github.com/Daniel5569/text-to-sql-proactive-data-analyst-engine)
-
----
-
-### 9. AI Collections & Back-office Automation Console
-![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-
-Collections workflow automation: overdue account queue, risk scoring, AI-generated action proposals, human approval gate, dispute guardrails, and audit trail. Built for founder-led fintech and B2B SaaS teams.
-
-**Stack:** Next.js 15 · TypeScript · React 19  
-[→ Repository](https://github.com/Daniel5569/ai-collections-console)
-
----
-
-## What runs through all of this
-
-- **Async-first:** gateways return `202 Accepted`; Python workers consume from Redis Streams
-- **Audit-first:** every decision is persisted before the response returns
-- **Human-in-the-loop:** approval gates before any destructive or external action
-- **CI-tested:** integration tests with real Postgres and Redis service containers
-- **Inspectable:** small enough to read end-to-end in a technical review
-
----
-
-## Stack across the portfolio
-
-| Layer | Technologies |
-|---|---|
-| Frontend / Gateway | Next.js 15, React 19, TypeScript, Tailwind CSS |
-| API validation | Zod, Prisma, Drizzle ORM |
-| Async queue | Redis Streams (XREADGROUP + XCLAIM dead-letter) |
-| Worker runtime | Python 3.12, FastAPI |
-| Database | PostgreSQL (3NF models, audit events) |
-| Infrastructure | Docker Compose, GitHub Actions CI |
-| Testing | Vitest, Pytest, Ruff, Black |
-
----
-
-## Contact
-
-Open to roles and contracts in AI infrastructure, agentic backend systems, and production AI tooling.
 
 Email: simbalanani@gmail.com · GitHub: [Daniel5569](https://github.com/Daniel5569)
