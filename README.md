@@ -4,7 +4,7 @@ Freelance developer. I build automations for documents, orders and back-office w
 
 Everything here is a demo or a small tool made with invented data. Each README says what works, what is simulated, and what is missing.
 
-> **Open to freelance work and contracts.** → simbalanani@gmail.com
+> **Open to freelance work and contracts.** → danielinociafro@gmail.com
 
 ---
 
@@ -47,4 +47,4 @@ Each one has a Docker Compose file to run it locally.
 
 ---
 
-Email: simbalanani@gmail.com · GitHub: [Daniel5569](https://github.com/Daniel5569)
+Email: danielinociafro@gmail.com · GitHub: [Daniel5569](https://github.com/Daniel5569)
