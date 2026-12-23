@@ -10,6 +10,15 @@ Everything here is a demo or a small tool made with invented data. Each README s
 
 ## Start here
 
+### [Bolle e fatture](https://github.com/Daniel5569/bolle-e-fatture) (Italian)
+Reads an order, a delivery note and an invoice, says what doesn't match and by how many euros, and prepares the email to the supplier. A person decides.
+On 26 invented cases it found 18 errors out of 18, with 11 false alarms. Runs in three commands, no keys needed.
+**Python · FastAPI · SQLite**
+
+### [Elenco dalla posta](https://github.com/Daniel5569/elenco-dalla-posta) (Italian)
+Reads a mailbox in read-only mode: who is waiting for an answer, for how long, and which documents each client still has to send. Tested only on invented mailboxes.
+**Python · IMAP**
+
 ### [Casework Platform](https://github.com/Daniel5569/aspnetcore-casework-platform)
 Back-end for a public office's digital desk: a citizen files a case, the office reviews and closes it, and every change is recorded.
 43 unit tests, plus integration tests on a real SQL Server that run in CI.
