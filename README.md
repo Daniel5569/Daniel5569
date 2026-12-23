@@ -25,7 +25,7 @@ The first two run in three commands, no keys needed.
 
 ## Also: .NET
 
-**[Casework Platform](https://github.com/Daniel5569/aspnetcore-casework-platform)**: back-end for a public office's digital desk. A citizen files a case, the office reviews and closes it, every change is recorded. 43 unit tests, plus integration tests on a real SQL Server in CI.
+**[Casework Platform](https://github.com/Daniel5569/aspnetcore-casework-platform)**: back-end for a public office's digital desk. A clerk opens a case, the office reviews and closes it, every change is recorded. 43 unit tests, plus integration tests on a real SQL Server in CI.
 
 ---
 
