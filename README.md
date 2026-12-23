@@ -1,36 +1,31 @@
 # Daniel Ciafro
 
-Freelance developer. I build automations for documents, orders and back-office work, where the program does the repetitive part and a person approves what matters.
+I build **Python tools and AI automations** for documents, email and back-office work. The program does the repetitive part, a person approves what matters.
 
-Everything here is a demo or a small tool made with invented data. Each README says what works, what is simulated, and what is missing.
+Founder of [Leviathan Solutions](https://leviathansolutions.it). Based in the Rome area, working remotely. I code with AI agents, then check and test what they write.
 
-> **Open to freelance work and contracts.** → danielinociafro@gmail.com
+Everything here is a demo or a small tool made with invented data. Each README says what works and what doesn't.
+
+> **Open to freelance work and contracts** → danielinociafro@gmail.com
 
 ---
 
-## Start here
+## Start here: Python
 
-### [Bolle e fatture](https://github.com/Daniel5569/bolle-e-fatture) (Italian)
-Reads an order, a delivery note and an invoice, says what doesn't match and by how many euros, and prepares the email to the supplier. A person decides.
-On 26 invented cases it found 18 errors out of 18, with 11 false alarms. Runs in three commands, no keys needed.
-**Python · FastAPI · SQLite**
+| Project | What it does | Proof |
+|---|---|---|
+| **[Bolle e fatture](https://github.com/Daniel5569/bolle-e-fatture)** (Italian) | Compares order, delivery note and invoice, says what doesn't match and by how many euros | 18 errors found out of 18 on 26 invented cases, 11 false alarms. 212 tests |
+| **[Elenco dalla posta](https://github.com/Daniel5569/elenco-dalla-posta)** (Italian) | Reads a mailbox in read-only mode: who is waiting for an answer, which documents are missing | Two invented mailboxes, 60 emails each. 103 tests |
+| **[Financial data search](https://github.com/Daniel5569/aircfo-rag-demo)** · [live demo](https://aircfo-rag-demo.vercel.app) | Ask why a cost went up, get the transactions behind it. Works from Claude through MCP | The live page runs without a model. No tests yet |
+| **[spendcap](https://github.com/Daniel5569/spendcap)** | Stops an AI agent when its dollar budget is gone | No dependencies. 19 tests |
 
-### [Elenco dalla posta](https://github.com/Daniel5569/elenco-dalla-posta) (Italian)
-Reads a mailbox in read-only mode: who is waiting for an answer, for how long, and which documents each client still has to send. Tested only on invented mailboxes.
-**Python · IMAP**
+The first two run in three commands, no keys needed.
 
-### [Casework Platform](https://github.com/Daniel5569/aspnetcore-casework-platform)
-Back-end for a public office's digital desk: a citizen files a case, the office reviews and closes it, and every change is recorded.
-43 unit tests, plus integration tests on a real SQL Server that run in CI.
-**.NET 9 · SQL Server · Keycloak · Docker**
+**Python · FastAPI · Pydantic · SQLite · PostgreSQL · MCP · LangGraph · pytest**
 
-### [Financial data search with MCP](https://github.com/Daniel5569/aircfo-rag-demo) · [live demo](https://aircfo-rag-demo.vercel.app)
-Ask why a cost went up and get the transactions behind it. The tools work from Claude through MCP; the live page runs without a model and picks the tool by keyword. The first request can take about a minute.
-**Python · FastAPI · MCP · React**
+## Also: .NET
 
-### [Ops Workflow Automation](https://github.com/Daniel5569/ops-workflow-automation-platform) · [live demo](https://ops-workflow-automation-platform.vercel.app)
-One queue for supplier approvals, customer escalations and invoice exceptions. Fixed rules suggest, a person decides. No AI model.
-**Next.js · Prisma · PostgreSQL · Python · Redis Streams**
+**[Casework Platform](https://github.com/Daniel5569/aspnetcore-casework-platform)**: back-end for a public office's digital desk. A citizen files a case, the office reviews and closes it, every change is recorded. 43 unit tests, plus integration tests on a real SQL Server in CI.
 
 ---
 
@@ -47,11 +42,11 @@ Each one has a Docker Compose file to run it locally.
 
 ## Interface demos and small tools
 
+- [Ops Workflow Automation](https://github.com/Daniel5569/ops-workflow-automation-platform) · [live demo](https://ops-workflow-automation-platform.vercel.app): one queue for supplier approvals, escalations and invoice exceptions. Fixed rules suggest, a person decides
 - [LLM evaluation dashboard](https://github.com/Daniel5569/llm-evaluation-observability-platform): screen and scoring rules, sample data
 - [Compliance evidence console](https://github.com/Daniel5569/security-compliance-evidence-automation): evidence review and a hash-linked audit log
 - [Support reply control](https://github.com/Daniel5569/support-knowledge-agent-control-plane): rules that decide when a person must approve a reply
 - [CRM approval flow](https://github.com/Daniel5569/revenue-ops-agent-workflow): risk tiers and approvals, in memory
-- [spendcap](https://github.com/Daniel5569/spendcap): a spending limit for programs that call AI models (Python, 19 tests)
 - [time-to-budget](https://github.com/Daniel5569/time-to-budget): time saved is not a budget cut, a one-page calculator
 
 ---
